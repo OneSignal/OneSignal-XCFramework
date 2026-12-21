@@ -10,7 +10,7 @@ This repository hosts the [OneSignal](https://www.onesignal.com) iOS SDK as an X
 
 ---
 
-[OneSignal](https://www.onesignal.com) is a customer engagement platform for email, push, SMS, and in-app messages. This plugin makes it easy to integrate your native iOS app with OneSignal.
+[OneSignal](https://www.onesignal.com) is a customer engagement platform for email, push, SMS, and in-app messages. This package adds the OneSignal SDK to your native iOS app.
 
 <p align="center"><img src="https://app.onesignal.com/images/ios_10_notification_image.gif" width="400" alt="iOS Notification"></p>
 
